@@ -4,7 +4,7 @@ const fs = require('fs').promises;
 
 let validatorAddress = "";
 let proposal = "";
-let space = "skalenetwotk.eth";
+let space = "skalenetwork.eth";
 let choice = 0;
 
 try {
